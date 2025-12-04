@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Shreeji Consultancy Homepage</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A2342", // Navy Blue
+                        "background-light": "#F4E9D8", // Light Beige
+                        "background-dark": "#101622",
+                        "accent": "#B8860B", // Gold/Ochre
+                        "text-light": "#0A2342",
+                        "text-dark": "#F4E9D8",
+                        "text-muted-light": "#556479",
+                        "text-muted-dark": "#a0aec0",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "hindi": ["Tiro Devanagari Hindi", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-white dark:bg-background-dark text-text-light dark:text-text-dark">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <header class="sticky top-0 z-50 w-full bg-primary dark:bg-background-dark/80 backdrop-blur-sm">
+            <div
+                class="max-w-7xl mx-auto flex items-center justify-between whitespace-nowrap px-4 sm:px-6 lg:px-8 py-4 border-b border-primary/10 dark:border-primary/50">
+                <a class="flex items-center gap-3 text-white dark:text-accent" href="#home">
+                    <div class="size-8">
+                        <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-xl font-bold tracking-tight">Shreeji Consultancy</h2>
+                </a>
+                <nav class="hidden md:flex flex-1 justify-end items-center gap-8">
+                    <a class="text-sm font-medium text-white dark:text-text-muted-dark hover:text-white dark:hover:text-white transition-colors"
+                        href="#about">About</a>
+                    <a class="text-sm font-medium text-white dark:text-text-muted-dark hover:text-white dark:hover:text-white transition-colors"
+                        href="#services">Services</a>
+                    <a class="text-sm font-medium text-white dark:text-text-muted-dark hover:text-white dark:hover:text-white transition-colors"
+                        href="#testimonials">Testimonials</a>
+                    <!-- <a class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary dark:hover:text-white transition-colors" href="#contact">Contact</a> -->
+                </nav>
+                <!-- <a class="hidden md:inline-flex items-center justify-center rounded-lg h-10 px-5 bg-primary text-background-light dark:bg-accent dark:text-background-dark text-sm font-bold tracking-wide hover:opacity-90 transition-opacity" href="#contact">
+Get a Quote
+</a> -->
+            </div>
+        </header>
+        <main class="flex flex-1 flex-col">
+            <section class="w-full" id="home">
+                <div class="px-4 sm:px-4 lg:px-8 py-16 sm:py-4 lg:py-16">
+                    <div class="relative min-h-[70vh] max-w-7xl mx-auto flex flex-col items-center justify-center text-center p-8 sm:p-12 lg:p-16 rounded-2xl overflow-hidden bg-cover bg-center"
+                        style='background-image: linear-gradient(to top, rgba(10, 35, 66, 0.8) 0%, rgba(10, 35, 66, 0.4) 50%, rgba(10, 35, 66, 0.1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1hw0e0ZCuLew2aTWM2IPfFhK-nNELcbejCkDR5sXR2PkoDEj8ZjOktTO1Kswg_0vavr5jz4wlR-XDGFuyb4k1e4n4C3JYV-rpiu0V60GuIqtqlHI4Cyuw7alRZq76z4CCEu6LwDbCgXc2hBPO9QDFw4YtdRoA9ULwDbpRCokP25drODxVmNB-2-L5FylPjlL83EPAW3XIwnIZyiKXDbJLFPaiaOnBnNQhFOcSJUJPLXcQCw5l6fsqZsnWxQnalxsj0Y-El7_KCts");'>
+                        <div class="flex flex-col gap-4 max-w-4xl">
+                            <h1
+                                class="text-white text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl uppercase">
+                                Shreeji Consultancy</h1>
+                            <h2 class="font-hindi text-3xl sm:text-4xl text-white/90">सेवा परमॊ धर्म</h2>
+                            <p class="text-accent text-lg sm:text-xl font-semibold tracking-widest uppercase mt-2">
+                                Balancing Your Books, Always</p>
+                            <!-- <a class="inline-flex items-center justify-center rounded-lg h-12 px-6 bg-accent text-primary text-base font-bold tracking-wide hover:opacity-90 transition-opacity w-fit mt-6 self-center"
+                                href="#contact">
+                                Schedule a Consultation
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32" id="about">
+                <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+                    <div class="w-full aspect-[4/5] rounded-2xl bg-cover bg-center"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAK0yXNnYM0AVDeFNrVpgeEM9ptEkOvyrBMr8ocfP6R4HW3zCINkvLYlL-rup-kvRPm5efx3bfG_nz-ptUeRTP3KwfRi1_W-9F9EdcGdz5bAa98KMgk8GqMtzXs_aTnvmGBllN9qgF8MuWlXD19iaLtrzbbKCRVX7IJiBmq8CJKv8KhluEpL2OovBnYf1AIP1132bSq638m-xat-dMkV9SS8FULn7iAfWyGM66s27W2_Q6Yq7I1mD6kgFXN87dzkM1CTG4syEObpZs");'>
+                    </div>
+                    <div class="flex flex-col gap-6">
+                        <h2
+                            class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl text-primary dark:text-accent">
+                            About Shreeji Consultancy</h2>
+                        <div
+                            class="space-y-4 text-lg font-normal leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                            <p>Founded by Dhrushal Bhayani, Shreeji Consultancy is dedicated to providing bespoke
+                                strategic solutions. Our mission is to empower businesses by leveraging deep industry
+                                expertise and a commitment to excellence, ensuring sustainable growth and a competitive
+                                edge in the marketplace.</p>
+                            <p>We believe in a partnership approach, working closely with our clients to understand
+                                their unique challenges and opportunities. Our goal is to deliver not just advice, but
+                                tangible results that drive long-term value.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32 bg-primary/5 dark:bg-white/5"
+                id="services">
+                <div class="max-w-7xl mx-auto flex flex-col gap-12 lg:gap-16">
+                    <div class="text-center max-w-3xl mx-auto">
+                        <h2
+                            class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl text-primary dark:text-accent">
+                            How We Can Help You</h2>
+                        <p class="mt-4 text-lg leading-relaxed text-text-muted-light dark:text-text-muted-dark">Our
+                            comprehensive services are designed to address your most critical business needs.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div
+                            class="flex flex-col gap-4 text-center items-center p-8 rounded-2xl bg-background-light dark:bg-background-dark/50 border border-primary/10 dark:border-white/10">
+                            <span class="material-symbols-outlined text-accent text-5xl">insights</span>
+                            <h3 class="text-xl font-bold text-primary dark:text-white">Strategic Planning</h3>
+                            <p
+                                class="text-base font-normal leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                                Crafting actionable roadmaps to navigate market complexities and achieve long-term
+                                objectives.</p>
+                        </div>
+                        <div
+                            class="flex flex-col gap-4 text-center items-center p-8 rounded-2xl bg-background-light dark:bg-background-dark/50 border border-primary/10 dark:border-white/10">
+                            <span class="material-symbols-outlined text-accent text-5xl">monitoring</span>
+                            <h3 class="text-xl font-bold text-primary dark:text-white">Market Analysis</h3>
+                            <p
+                                class="text-base font-normal leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                                Delivering in-depth market insights to identify opportunities and mitigate risks
+                                effectively.</p>
+                        </div>
+                        <div
+                            class="flex flex-col gap-4 text-center items-center p-8 rounded-2xl bg-background-light dark:bg-background-dark/50 border border-primary/10 dark:border-white/10">
+                            <span class="material-symbols-outlined text-accent text-5xl">lan</span>
+                            <h3 class="text-xl font-bold text-primary dark:text-white">Digital Transformation</h3>
+                            <p
+                                class="text-base font-normal leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                                Guiding your business through technological adoption to enhance efficiency and
+                                innovation.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32" id="testimonials">
+                <div class="max-w-7xl mx-auto flex flex-col gap-12 lg:gap-16">
+                    <div class="text-center max-w-3xl mx-auto">
+                        <h2
+                            class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl text-primary dark:text-accent">
+                            What Our Clients Say</h2>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <div class="flex flex-col gap-6 p-8 rounded-2xl bg-primary/5 dark:bg-white/5">
+                            <div class="flex text-accent"><span class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span></div>
+                            <blockquote class="text-lg leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                                "Their strategic insights were a game-changer for our company. We've seen incredible
+                                growth since partnering with them."</blockquote>
+                            <footer class="mt-auto">
+                                <p class="text-base font-bold text-primary dark:text-white">Aarav Patel</p>
+                                <p class="text-sm text-text-muted-light dark:text-text-muted-dark">CEO, Innovatech
+                                    Solutions</p>
+                            </footer>
+                        </div>
+                        <div class="flex flex-col gap-6 p-8 rounded-2xl bg-primary/5 dark:bg-white/5">
+                            <div class="flex text-accent"><span class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span></div>
+                            <blockquote class="text-lg leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                                "The market analysis provided by Shreeji Consultancy was thorough and incredibly
+                                valuable. Highly recommended."</blockquote>
+                            <footer class="mt-auto">
+                                <p class="text-base font-bold text-primary dark:text-white">Priya Sharma</p>
+                                <p class="text-sm text-text-muted-light dark:text-text-muted-dark">Marketing Director,
+                                    Nexus Enterprises</p>
+                            </footer>
+                        </div>
+                        <div class="flex flex-col gap-6 p-8 rounded-2xl bg-primary/5 dark:bg-white/5">
+                            <div class="flex text-accent"><span class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span><span
+                                    class="material-symbols-outlined">star</span></div>
+                            <blockquote class="text-lg leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                                "A truly professional and dedicated team. They helped us navigate our digital
+                                transformation seamlessly."</blockquote>
+                            <footer class="mt-auto">
+                                <p class="text-base font-bold text-primary dark:text-white">Rohan Mehta</p>
+                                <p class="text-sm text-text-muted-light dark:text-text-muted-dark">COO, Future Forward
+                                    Inc.</p>
+                            </footer>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- <section class="w-full px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32 bg-primary/5 dark:bg-white/5" id="contact">
+<div class="max-w-3xl mx-auto flex flex-col gap-6 text-center">
+<h2 class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl text-primary dark:text-accent">Let's Start a Conversation</h2>
+<p class="text-lg leading-relaxed text-text-muted-light dark:text-text-muted-dark">We're here to help you achieve your business goals. Reach out to us to learn more about how we can work together.</p>
+<form class="flex flex-col gap-4 mt-6 text-left">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<input class="w-full h-12 px-4 rounded-lg border-primary/20 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-accent focus:border-accent transition-shadow" placeholder="Your Name" type="text"/>
+<input class="w-full h-12 px-4 rounded-lg border-primary/20 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-accent focus:border-accent transition-shadow" placeholder="Your Email" type="email"/>
+</div>
+<input class="w-full h-12 px-4 rounded-lg border-primary/20 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-accent focus:border-accent transition-shadow" placeholder="Subject" type="text"/>
+<textarea class="w-full p-4 rounded-lg border-primary/20 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-accent focus:border-accent transition-shadow" placeholder="Your Message" rows="5"></textarea>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-light dark:bg-accent dark:text-background-dark text-base font-bold tracking-wide hover:opacity-90 transition-opacity self-center sm:self-start" type="submit">
+<span class="truncate">Send Message</span>
+</button>
+</form>
+</div>
+</section> -->
+        </main>
+        <footer class="w-full bg-primary dark:bg-background-dark text-background-light dark:text-text-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <div class="col-span-1 md:col-span-5 flex flex-col gap-4">
+                        <a class="flex items-center gap-3 text-accent" href="#home">
+                            <div class="size-8">
+                                <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path clip-rule="evenodd"
+                                        d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z"
+                                        fill="currentColor" fill-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <h2 class="text-xl font-bold tracking-tight">Shreeji Consultancy</h2>
+                        </a>
+                        <p class="text-base text-white/70 dark:text-text-muted-dark max-w-sm">Your partner in strategic
+                            growth and business excellence.</p>
+                    </div>
+                    <div class="col-span-1 md:col-span-2 flex flex-col gap-4">
+                        <h3 class="font-bold text-lg text-white/90 dark:text-white">Quick Links</h3>
+                        <div class="flex flex-col gap-2">
+                            <a class="text-base text-white/70 dark:text-text-muted-dark hover:text-accent transition-colors"
+                                href="#about">About</a>
+                            <a class="text-base text-white/70 dark:text-text-muted-dark hover:text-accent transition-colors"
+                                href="#services">Services</a>
+                            <!-- <a class="text-base text-white/70 dark:text-text-muted-dark hover:text-accent transition-colors" href="#contact">Contact</a> -->
+                        </div>
+                    </div>
+                    <div class="col-span-1 md:col-span-2 flex flex-col gap-4">
+                        <h3 class="font-bold text-lg text-white/90 dark:text-white">Contact Us</h3>
+                        <div class="flex flex-col gap-2">
+                            <p class="text-base text-white/70 dark:text-text-muted-dark">info@shreeji.co</p>
+                            <p class="text-base text-white/70 dark:text-text-muted-dark">+91 81406 96373</p>
+                        </div>
+                    </div>
+                    <div class="col-span-1 md:col-span-3 flex flex-col gap-4">
+                        <h3 class="font-bold text-lg text-white/90 dark:text-white">Follow Us</h3>
+                        <div class="flex gap-4">
+                            <a class="text-white/70 dark:text-text-muted-dark hover:text-accent transition-colors"
+                                href="#"><svg aria-hidden="true" class="w-6 h-6" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path clip-rule="evenodd"
+                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                                        fill-rule="evenodd"></path>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="mt-12 pt-8 border-t border-white/20 dark:border-white/10 text-center text-sm text-white/50 dark:text-text-muted-dark">
+                    <p>© 2024 Shreeji Consultancy. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
